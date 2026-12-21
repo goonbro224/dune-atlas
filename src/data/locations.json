@@ -1,0 +1,123 @@
+[
+  {
+    "id": "arrakeen",
+    "name": "Arrakeen",
+    "type": "location",
+    "planetId": "arrakis",
+    "category": "settlement",
+    "illustrativeCoords": [
+      44,
+      -20
+    ],
+    "summary": "The ancient northern capital city and primary spaceport basin of Arrakis.",
+    "description": "Built behind the Shield Wall, housing the Residency and spaceport.",
+    "strategicImportance": "Controls Guild freighter landings and shields administration.",
+    "civilizationIds": [
+      "imperium-society",
+      "fremen"
+    ],
+    "characterIds": [
+      "duke-leto",
+      "paul-atreides",
+      "lady-jessica"
+    ],
+    "canonStatus": "Primary Novel & Film Canon (Coordinates illustrative)",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book I",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "sietch-tabr",
+    "name": "Sietch Tabr",
+    "type": "location",
+    "planetId": "arrakis",
+    "category": "sietch",
+    "illustrativeCoords": [
+      18,
+      52
+    ],
+    "summary": "A hidden Fremen cavern fortress commanded by Naib Stilgar.",
+    "description": "Sanctuary of Paul Atreides and Lady Jessica in the desert.",
+    "strategicImportance": "Political and spiritual birthplace of the Muad'Dib insurgency.",
+    "civilizationIds": [
+      "fremen"
+    ],
+    "characterIds": [
+      "stilgar",
+      "chani",
+      "paul-atreides",
+      "lady-jessica"
+    ],
+    "canonStatus": "Primary Novel & Film Canon (Coordinates illustrative)",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book II",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "shield-wall",
+    "name": "The Shield Wall",
+    "type": "location",
+    "planetId": "arrakis",
+    "category": "landmark",
+    "illustrativeCoords": [
+      50,
+      -35
+    ],
+    "summary": "A massive natural mountain barrier shielding Arrakeen from sandstorms.",
+    "description": "Breached later by House atomics during the Battle of Arrakeen.",
+    "strategicImportance": "Natural defense line and weather shield.",
+    "civilizationIds": [
+      "imperium-society",
+      "fremen"
+    ],
+    "characterIds": [
+      "paul-atreides"
+    ],
+    "canonStatus": "Primary Novel & Film Canon (Coordinates illustrative)",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book III",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "deep-erg-spice",
+    "name": "Deep Erg Harvesting Zone",
+    "type": "location",
+    "planetId": "arrakis",
+    "category": "spice-field",
+    "illustrativeCoords": [
+      -12,
+      -18
+    ],
+    "summary": "Volatile open-desert sand seas rich in surface spice blows.",
+    "description": "Where harvesters extract Melange before sandworms arrive.",
+    "strategicImportance": "Generates the wealth sustaining CHOAM and the Guild.",
+    "civilizationIds": [
+      "fremen",
+      "imperium-society"
+    ],
+    "characterIds": [
+      "duke-leto",
+      "paul-atreides"
+    ],
+    "canonStatus": "Illustrative representation of canon deep-desert zones",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book I",
+        "canon": "novel"
+      }
+    ]
+  }
+]

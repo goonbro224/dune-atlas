@@ -1,0 +1,23 @@
+[
+  {
+    "id": "spice-melange",
+    "name": "Spice Melange",
+    "type": "resource",
+    "originPlanetId": "arrakis",
+    "valueExplanation": "Extends lifespan, enables prescience, and powers foldspace navigation.",
+    "dependentFactionIds": [
+      "house-corrino",
+      "house-atreides",
+      "house-harkonnen"
+    ],
+    "summary": "The most valuable substance in the Known Universe.",
+    "description": "Produced solely on Arrakis.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  }
+]

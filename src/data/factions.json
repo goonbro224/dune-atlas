@@ -1,0 +1,90 @@
+[
+  {
+    "id": "house-atreides",
+    "name": "House Atreides",
+    "type": "faction",
+    "leadership": "Duke Leto Atreides",
+    "objectives": "Honor-driven governance and survival.",
+    "territoryIds": [
+      "caladan",
+      "arrakis"
+    ],
+    "memberIds": [
+      "duke-leto",
+      "lady-jessica",
+      "paul-atreides"
+    ],
+    "allyIds": [
+      "fremen"
+    ],
+    "rivalIds": [
+      "house-harkonnen"
+    ],
+    "summary": "A Great House renowned for justice and loyalty.",
+    "description": "Rulers of Caladan and briefly Arrakis.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "house-harkonnen",
+    "name": "House Harkonnen",
+    "type": "faction",
+    "leadership": "Baron Vladimir Harkonnen",
+    "objectives": "Spice monopoly and destruction of Atreides.",
+    "territoryIds": [
+      "giedi-prime",
+      "arrakis"
+    ],
+    "memberIds": [
+      "baron-harkonnen"
+    ],
+    "allyIds": [
+      "house-corrino"
+    ],
+    "rivalIds": [
+      "house-atreides",
+      "fremen"
+    ],
+    "summary": "Industrial Great House ruling Giedi Prime.",
+    "description": "Longtime rivals of House Atreides.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "house-corrino",
+    "name": "House Corrino",
+    "type": "faction",
+    "leadership": "Padishah Emperor Shaddam IV",
+    "objectives": "Preserve the Golden Lion Throne.",
+    "territoryIds": [
+      "kaitain",
+      "salusa-secundus"
+    ],
+    "memberIds": [],
+    "allyIds": [
+      "house-harkonnen"
+    ],
+    "rivalIds": [
+      "house-atreides"
+    ],
+    "summary": "Imperial dynasty of the Known Universe.",
+    "description": "Backed by the Sardaukar legions.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  }
+]

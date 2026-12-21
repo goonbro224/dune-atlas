@@ -1,0 +1,252 @@
+[
+  {
+    "id": "arrakis",
+    "name": "Arrakis",
+    "type": "planet",
+    "aliases": [
+      "Dune",
+      "Rakis"
+    ],
+    "classification": "Desert planet (Class: Arid)",
+    "starSystem": "Canopus (third planet)",
+    "isIllustrativePosition": true,
+    "galaxyCoords": [
+      0,
+      0,
+      0
+    ],
+    "visuals": {
+      "baseColor": "#c99559",
+      "secondaryColor": "#7e4d23",
+      "atmosphereColor": "#e3b982",
+      "radius": 1.35,
+      "surfaceType": "desert"
+    },
+    "summary": "The sole natural source of the spice Melange, making it the strategic linchpin of the Imperium.",
+    "description": "Arrakis is a harsh, water-scarce desert world dominated by vast sand seas, rocky ergs, and the Shield Wall protecting the northern basin.",
+    "climate": "Extreme aridity, violent Coriolis storms, lethal daytime heat, cold nights.",
+    "geography": "Polar ice caps, northern rocky Shield Wall, Imperial Basin, endless deep-desert ergs.",
+    "population": "Not precisely established in available novel canon.",
+    "rulingHouseId": "house-atreides",
+    "resourceIds": [
+      "spice-melange"
+    ],
+    "civilizationIds": [
+      "fremen"
+    ],
+    "locationIds": [
+      "arrakeen",
+      "sietch-tabr",
+      "shield-wall",
+      "deep-erg-spice"
+    ],
+    "characterIds": [
+      "paul-atreides",
+      "lady-jessica",
+      "duke-leto",
+      "stilgar",
+      "chani"
+    ],
+    "connectedPlanetIds": [
+      "caladan",
+      "giedi-prime",
+      "kaitain",
+      "salusa-secundus"
+    ],
+    "canonStatus": "Primary Novel & Film Canon",
+    "adaptationNotes": "The 2021 and 2024 films emphasize brutalist monolithic architecture in Arrakeen.",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book I",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "caladan",
+    "name": "Caladan",
+    "type": "planet",
+    "aliases": [
+      "Dan"
+    ],
+    "classification": "Oceanic / Temperate planet",
+    "starSystem": "Delta Pavonis (third planet)",
+    "isIllustrativePosition": true,
+    "galaxyCoords": [
+      -11,
+      2.5,
+      -6
+    ],
+    "visuals": {
+      "baseColor": "#284c63",
+      "secondaryColor": "#2f573d",
+      "atmosphereColor": "#6fa4c7",
+      "radius": 1.15,
+      "surfaceType": "oceanic"
+    },
+    "summary": "The ancestral ocean-rich fief of House Atreides for twenty-six generations.",
+    "description": "A lush world of abundant seas, misty archipelagos, and rice paddies.",
+    "climate": "Temperate, overcast, high rainfall and steady ocean winds.",
+    "geography": "Expansive oceans, volcanic coastal cliffs, Castle Caladan.",
+    "population": "Not established in available canon.",
+    "rulingHouseId": "house-atreides",
+    "resourceIds": [],
+    "civilizationIds": [
+      "imperium-society"
+    ],
+    "locationIds": [],
+    "characterIds": [
+      "duke-leto",
+      "paul-atreides",
+      "lady-jessica"
+    ],
+    "connectedPlanetIds": [
+      "arrakis",
+      "kaitain"
+    ],
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book I",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "giedi-prime",
+    "name": "Giedi Prime",
+    "type": "planet",
+    "classification": "Industrialized / Polluted world",
+    "starSystem": "36 Ophiuchi B",
+    "isIllustrativePosition": true,
+    "galaxyCoords": [
+      10,
+      -1.8,
+      -8
+    ],
+    "visuals": {
+      "baseColor": "#2a2b2f",
+      "secondaryColor": "#45423c",
+      "atmosphereColor": "#6e6e72",
+      "radius": 1.1,
+      "surfaceType": "industrial"
+    },
+    "summary": "The heavily industrialized seat of House Harkonnen.",
+    "description": "Historically degraded by rampant heavy industry and feudal brutality.",
+    "climate": "Overcast, low photosynthetic activity, polluted urban basins.",
+    "geography": "Sprawling industrial cities, gladiatorial arenas.",
+    "population": "Not established in available canon.",
+    "rulingHouseId": "house-harkonnen",
+    "resourceIds": [],
+    "civilizationIds": [
+      "imperium-society"
+    ],
+    "locationIds": [],
+    "characterIds": [
+      "baron-harkonnen"
+    ],
+    "connectedPlanetIds": [
+      "arrakis",
+      "kaitain"
+    ],
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book I",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "kaitain",
+    "name": "Kaitain",
+    "type": "planet",
+    "classification": "Temperate Imperial Capital",
+    "starSystem": "Not definitively stated in primary Frank Herbert novels",
+    "isIllustrativePosition": true,
+    "galaxyCoords": [
+      -3.5,
+      4.5,
+      11
+    ],
+    "visuals": {
+      "baseColor": "#b89f6d",
+      "secondaryColor": "#536052",
+      "atmosphereColor": "#d7c7a0",
+      "radius": 1.2,
+      "hasRings": true,
+      "surfaceType": "imperial"
+    },
+    "summary": "The opulent seat of House Corrino and administrative heart of the Imperium.",
+    "description": "Kaitain embodies Imperial grandeur under Emperor Shaddam IV.",
+    "climate": "Artificially moderated temperate climate.",
+    "geography": "Monumental palace districts and ceremonial gardens.",
+    "population": "Not established in available canon.",
+    "rulingHouseId": "house-corrino",
+    "resourceIds": [],
+    "civilizationIds": [
+      "imperium-society"
+    ],
+    "locationIds": [],
+    "characterIds": [],
+    "connectedPlanetIds": [
+      "salusa-secundus",
+      "arrakis"
+    ],
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Appendix IV",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "salusa-secundus",
+    "name": "Salusa Secundus",
+    "type": "planet",
+    "classification": "Harsh / Prison world",
+    "starSystem": "Gamma Waiping (third planet)",
+    "isIllustrativePosition": true,
+    "galaxyCoords": [
+      7.5,
+      -3.5,
+      9
+    ],
+    "visuals": {
+      "baseColor": "#3e4246",
+      "secondaryColor": "#5a3d2d",
+      "atmosphereColor": "#7f7268",
+      "radius": 0.95,
+      "surfaceType": "volcanic"
+    },
+    "summary": "The Imperial prison planet and brutal training forge of the Sardaukar.",
+    "description": "Devastated by atomic war in the ancient past, producing Sardaukar legions.",
+    "climate": "Severe storms, toxic wastelands, extreme lethality.",
+    "geography": "Barren stone plateaus, subterranean barracks.",
+    "population": "Not established in available canon.",
+    "rulingHouseId": "house-corrino",
+    "resourceIds": [],
+    "civilizationIds": [
+      "imperium-society"
+    ],
+    "locationIds": [],
+    "characterIds": [],
+    "connectedPlanetIds": [
+      "kaitain",
+      "arrakis"
+    ],
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Appendix IV",
+        "canon": "novel"
+      }
+    ]
+  }
+]

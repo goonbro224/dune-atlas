@@ -1,0 +1,203 @@
+[
+  {
+    "id": "paul-atreides",
+    "name": "Paul Atreides",
+    "type": "character",
+    "aliases": [
+      "Muad'Dib",
+      "Usul",
+      "Lisan al-Gaib"
+    ],
+    "titles": [
+      "Heir of House Atreides",
+      "Duke of Arrakis"
+    ],
+    "species": "Human",
+    "homeworldId": "caladan",
+    "factionIds": [
+      "house-atreides",
+      "fremen"
+    ],
+    "associatedPlanetIds": [
+      "caladan",
+      "arrakis"
+    ],
+    "parentIds": [
+      "duke-leto",
+      "lady-jessica"
+    ],
+    "abilities": [
+      "Prana-Bindu & Voice",
+      "Mentat computation",
+      "Prescience"
+    ],
+    "summary": "Son of Duke Leto and Lady Jessica who rises to become Muad'Dib.",
+    "description": "Survives the Harkonnen ambush and leads the Fremen.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "lady-jessica",
+    "name": "Lady Jessica",
+    "type": "character",
+    "titles": [
+      "Bound Concubine",
+      "Reverend Mother of Sietch Tabr"
+    ],
+    "species": "Human",
+    "homeworldId": "caladan",
+    "factionIds": [
+      "house-atreides",
+      "fremen"
+    ],
+    "associatedPlanetIds": [
+      "caladan",
+      "arrakis"
+    ],
+    "parentIds": [],
+    "abilities": [
+      "Voice",
+      "Other Memory"
+    ],
+    "summary": "Bene Gesserit adept and mother of Paul Atreides.",
+    "description": "Becomes Reverend Mother of Sietch Tabr.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "duke-leto",
+    "name": "Duke Leto Atreides",
+    "type": "character",
+    "titles": [
+      "Duke of Caladan",
+      "Governor of Arrakis"
+    ],
+    "species": "Human",
+    "homeworldId": "caladan",
+    "factionIds": [
+      "house-atreides"
+    ],
+    "associatedPlanetIds": [
+      "caladan",
+      "arrakis"
+    ],
+    "parentIds": [],
+    "abilities": [
+      "Statecraft",
+      "Leadership"
+    ],
+    "summary": "Honorable head of House Atreides.",
+    "description": "Assumes fief-rule of Arrakis.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "stilgar",
+    "name": "Stilgar",
+    "type": "character",
+    "titles": [
+      "Naib of Sietch Tabr"
+    ],
+    "species": "Human",
+    "homeworldId": "arrakis",
+    "factionIds": [
+      "fremen"
+    ],
+    "associatedPlanetIds": [
+      "arrakis"
+    ],
+    "parentIds": [],
+    "abilities": [
+      "Desert strategy",
+      "Sandworm riding"
+    ],
+    "summary": "Fremen Naib who grants Paul and Jessica sanctuary.",
+    "description": "Mentor to Paul in desert survival.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "chani",
+    "name": "Chani",
+    "type": "character",
+    "aliases": [
+      "Sihaya"
+    ],
+    "titles": [
+      "Fremen Warrior",
+      "Sayyadina"
+    ],
+    "species": "Human",
+    "homeworldId": "arrakis",
+    "factionIds": [
+      "fremen"
+    ],
+    "associatedPlanetIds": [
+      "arrakis"
+    ],
+    "parentIds": [],
+    "abilities": [
+      "Desert survival",
+      "Fedaykin combat"
+    ],
+    "summary": "Fremen warrior and partner of Paul Atreides.",
+    "description": "Daughter of Liet-Kynes in novel canon.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "baron-harkonnen",
+    "name": "Baron Vladimir Harkonnen",
+    "type": "character",
+    "titles": [
+      "Siridar-Baron of Giedi Prime"
+    ],
+    "species": "Human",
+    "homeworldId": "giedi-prime",
+    "factionIds": [
+      "house-harkonnen"
+    ],
+    "associatedPlanetIds": [
+      "giedi-prime",
+      "arrakis"
+    ],
+    "parentIds": [],
+    "abilities": [
+      "Political intrigue"
+    ],
+    "summary": "Patriarch of House Harkonnen.",
+    "description": "Orchestrates the fall of House Atreides.",
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "canon": "novel"
+      }
+    ]
+  }
+]

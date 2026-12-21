@@ -1,0 +1,106 @@
+[
+  {
+    "id": "fremen",
+    "name": "Fremen",
+    "type": "civilization",
+    "origins": "Descended from the Zensunni Wanderers.",
+    "population": "Uncounted by the Imperium.",
+    "religion": "Syncretic Zensunni tradition with Missionaria Protectiva prophecy.",
+    "economy": "Water discipline, spice tribute, sietch manufacture.",
+    "military": "Guerrilla desert warfare, crysknives, sandworm riding.",
+    "language": "Chakobsa and desert dialects.",
+    "summary": "The resilient desert people of Arrakis.",
+    "description": "Hidden inside sealed rock sietches, the Fremen turned scarcity into discipline.",
+    "planetIds": [
+      "arrakis"
+    ],
+    "characterIds": [
+      "stilgar",
+      "chani",
+      "paul-atreides",
+      "lady-jessica"
+    ],
+    "hierarchy": [
+      {
+        "id": "naib",
+        "label": "Naib (Tribal Leader)",
+        "authorityType": "political",
+        "description": "Earned political and military command of a sietch.",
+        "characterId": "stilgar",
+        "children": [
+          {
+            "id": "rev-mother",
+            "label": "Sayyadina / Reverend Mother",
+            "authorityType": "spiritual",
+            "description": "Spiritual authority and genetic memory.",
+            "characterId": "lady-jessica"
+          },
+          {
+            "id": "fedaykin",
+            "label": "Fedaykin & Sietch Warriors",
+            "authorityType": "military",
+            "description": "Disciplined desert fighters.",
+            "characterId": "chani"
+          }
+        ]
+      }
+    ],
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Book II",
+        "canon": "novel"
+      }
+    ]
+  },
+  {
+    "id": "imperium-society",
+    "name": "Imperial Feudal Society",
+    "type": "civilization",
+    "origins": "Established after the Butlerian Jihad.",
+    "population": "Billions across the Known Universe.",
+    "religion": "Orange Catholic Bible synthesis.",
+    "economy": "Managed by CHOAM and spice exports.",
+    "military": "Imperial Sardaukar and Landsraad forces.",
+    "language": "Galach.",
+    "summary": "The tripartite balance of the Padishah Imperium.",
+    "description": "A neo-feudal interstellar order.",
+    "planetIds": [
+      "kaitain",
+      "salusa-secundus",
+      "caladan",
+      "giedi-prime"
+    ],
+    "characterIds": [
+      "duke-leto",
+      "baron-harkonnen",
+      "paul-atreides"
+    ],
+    "hierarchy": [
+      {
+        "id": "emperor",
+        "label": "Padishah Emperor (House Corrino)",
+        "authorityType": "political",
+        "description": "Holds the Golden Lion Throne on Kaitain.",
+        "children": [
+          {
+            "id": "great-houses",
+            "label": "Landsraad Great Houses",
+            "authorityType": "political",
+            "description": "Planetary rulers with CHOAM shares.",
+            "characterId": "duke-leto"
+          }
+        ]
+      }
+    ],
+    "canonStatus": "Primary Novel & Film Canon",
+    "sources": [
+      {
+        "title": "Dune (1965)",
+        "chapterOrScene": "Terminology",
+        "canon": "novel"
+      }
+    ]
+  }
+]
